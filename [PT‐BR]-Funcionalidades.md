@@ -17,7 +17,7 @@ O Portal centraliza documentos oficiais e organiza solicitações entre encarreg
 - **Administrador/Secretário:** administra arquivos e atende solicitações de acordo com suas permissões e setores. Pode ter mais de um setor, mas opera com um setor ativo por vez.
 - As ações são controladas por **capabilities**. `cargo` identifica/exibe o perfil, mas não concede autorização por si só.
 
-## . Requisitos funcionais
+## 2. Requisitos funcionais
 
 ### RF-01 — Autenticação, sessão e contexto
 
